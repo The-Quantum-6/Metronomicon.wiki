@@ -16,3 +16,6 @@ Meeting plans are written in norwegian.
 
 ## * [User Stories](./User-Stories)
 User stories are written in english.
+
+## * [Timeslots](./Timeslots)
+Meeting timeslots.
