@@ -1,5 +1,8 @@
 # Home of the Metronomicon website.
 
+Meeting documents and internal plannining documents are written in norwegian. 
+Comments and technical documents are written in english.
+
 
 ***
 
@@ -10,3 +13,6 @@ Meeting minutes are written in norwegian.
 
 ## * [Meeting plans](./Plans)
 Meeting plans are written in norwegian.
+
+## * [User Stories](./User-Stories)
+User stories are written in english.
