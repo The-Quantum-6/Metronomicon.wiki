@@ -6,3 +6,4 @@ Plan for the day:
 - Prosjektoppsett
 - (React)
 - (Rust)
+- Issues
