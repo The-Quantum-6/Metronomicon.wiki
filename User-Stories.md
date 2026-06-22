@@ -1,5 +1,15 @@
 ## User stories (for MVP):
-- «As a user, I want to create an account and log in, so that I can access the platform»
-- «As a user, I want to browse subjects, so that I can find useful study material» 
-- «As root, I want to assign and revoke admin roles, so that I can control who manages the platform»
-- «As an admin, I want to create, edit, and delete subjects, so that the platform stays well-organised»
+- As a STUDENT, I want to:
+  - View links to external information SUCH THAT I don't have to search for external info myself.
+  - View and download resources related to a course SUCH THAT I can learn.
+  - See which resources are officially sourced, SUCH THAT I can be critical of unofficial sources.
+  - View project ideas related to a courses curriculum SUCH THAT I can be inspired to take a course and practice my courses better.
+  - View frequently asked questions SUCH THAT I can get answers to questions faster and bother TAs and teachers less.
+  - Read a general students introduction of a course SUCH THAT I can consider whether I want to attend the course and hear the students general impression.
+  - Be able to discuss the project ideas and solutions with other users SUCH THAT I can be more motivated to do the projects, receive help and share my own solution to help and motivate others.
+  - Log in to quickly see my own courses SUCH THAT I can find relevant info faster.
+  - Report incorrect information SUCH THAT the site can be improved and not mislead me and others.
+  - Upload resources to courses SUCH THAT others can benefit from material I've found useful.
+  - Upload suggested changes to students impression of the course SUCH THAT the course impression reflects a broader range of student experiences.
+  - Upload suggested project ideas SUCH THAT others can be inspired the way I was.
+  - Receive rewards in my student association that cooperates with the site, for contributing to the site, SUCH THAT I am motivated to contribute more.
