@@ -1,4 +1,4 @@
-## User stories (for MVP):
+## User stories:
 - As a STUDENT, I want to:
   - View links to external information SUCH THAT I don't have to search for external info myself.
   - View and download resources related to a course SUCH THAT I can learn.
