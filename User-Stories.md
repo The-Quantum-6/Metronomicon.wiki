@@ -13,3 +13,22 @@
   - Upload suggested changes to students impression of the course SUCH THAT the course impression reflects a broader range of student experiences.
   - Upload suggested project ideas SUCH THAT others can be inspired the way I was.
   - Receive rewards in my student association that cooperates with the site, for contributing to the site, SUCH THAT I am motivated to contribute more.
+
+- As a TEACHER, I want to:
+  - Be notified if my own content/notes are published on the site SUCH THAT I can request removal if needed.
+  - Edit or delete content I have produced that others have published SUCH THAT I can manage my copyrighted material.
+  - Tag content as "official" SUCH THAT important information is highlighted and easy to distinguish from unofficial contributions.
+  - Grant permissions to other users for my subject SUCH THAT they can help manage it on my behalf.
+  - Delegate moderation responsibility for my subject to the Student Association SUCH THAT the page is maintained even when I don't have time.
+  - Report content to site administrators SUCH THAT copyrighted material can be removed if necessary.
+  - Answer both anonymous and non-anonymous questions SUCH THAT I can respond in whichever way feels appropriate to the question.
+
+- As a STUDENT ASSOSIATION, I want to:
+  - Grant permissions to other users for a subject SUCH THAT we have enough moderators to maintain it.
+  - Tag content SUCH THAT users can navigate the course page more easily.
+  - Publish, edit, and delete content SUCH THAT we can keep the subject page accurate and up to date.
+  - Cooperate with site administrators SUCH THAT overall site quality improves.
+  - Create new subject pages SUCH THAT other users have a place to contribute content.
+  - Publish important information and deadlines SUCH THAT students can find them easily.
+  - Publish important links SUCH THAT students can find relevant resources easily.
+  - Answer both anonymous and non-anonymous questions SUCH THAT students get faster answers.
