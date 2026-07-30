@@ -9,8 +9,8 @@
 
 | Purpose | Technology |
 |---|---|
-| Frontend framework | React |
-| Frontend language | TypeScript |
+| Framework | React |
+| Language | TypeScript |
 | Component library | Aksel |
 | Styling | Tailwind |
 | Static site generator | Vite |
