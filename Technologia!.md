@@ -1,5 +1,3 @@
-# Technologies
-
 ## Version control
 
 | Purpose | Technology |
